@@ -31,7 +31,7 @@ Kasutame küll:
 2) OpenSSL parameetrit SSL_OP_NO_SESSION_RESUMPTION_ON_RENEGOTIATION
 kuid neil ei ole mõju.
 
-Samuti ei ole mõju saki sulgemisel.
+Samuti ei ole mõju saki ega sirviku ühe akna sulgemisel sulgemisel. Sirvik tuleb sulgeda täielikult, s.t kõik aknad.
 
 SSL_OP_NO_SESSION_RESUMPTION_ON_RENEGOTIATION
 
