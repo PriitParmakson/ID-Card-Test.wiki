@@ -45,6 +45,7 @@ SSL_OP_NO_SESSION_RESUMPTION_ON_RENEGOTIATION 	Instructs OpenSSL to always start
 
 https://github.com/nodejs/node/issues/2259
 
+https://medium.com/@sevcsik/authentication-using-https-client-certificates-3c9d270e8326
 
 
 
