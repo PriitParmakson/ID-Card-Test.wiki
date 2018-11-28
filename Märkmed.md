@@ -47,6 +47,7 @@ https://github.com/nodejs/node/issues/2259
 
 https://medium.com/@sevcsik/authentication-using-https-client-certificates-3c9d270e8326
 
+Andrise õpetus: https://gist.github.com/andris9/1132553/46058155112309a75c54248ca7905c3490c05a4c
 
 
 
